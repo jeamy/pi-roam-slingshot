@@ -1,3 +1,9 @@
+## [0.2.0]
+
+### Added
+
+- A new figure: the blackbird.
+
 ## [0.1.0]
 
 ### Added

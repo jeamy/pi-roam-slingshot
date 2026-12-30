@@ -1,7 +1,7 @@
 # Slingshot
 
 A little figure on every page of Pi Roam: pull it back like a slingshot, aim along the dotted curve, let go, and it
-clicks what it hits. Choose an AI symbol, a dolphin, a banana or a mouse. A plugin for Pi Roam, in English and German.
+clicks what it hits. Choose an AI symbol, a dolphin, a banana, a mouse or a blackbird. A plugin for Pi Roam, in English and German.
 
 ![A dolphin pulled back, its dotted curve ending at the message field, which has a glowing frame](docs/slingshot.png)
 
@@ -65,5 +65,5 @@ one they don't find by themselves).
 
 ## License
 
-[MIT](LICENSE). The dolphin, banana and mouse are from [Noto Emoji](https://github.com/googlefonts/noto-emoji) by Google,
-under the [Apache License 2.0](figures/LICENSE).
+[MIT](LICENSE). The dolphin, banana, mouse and blackbird are from [Noto Emoji](https://github.com/googlefonts/noto-emoji) by Google,
+under the [Apache License 2.0](figures/LICENSE); the blackbird is recoloured.

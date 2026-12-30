@@ -1,6 +1,7 @@
 // The figures the slingshot shoots: the AI spark in its disc, and the pictures (Noto Emoji, `figures/LICENSE`).
 
 import banana from "./figures/banana.svg?url";
+import blackbird from "./figures/blackbird.svg?url";
 import dolphin from "./figures/dolphin.svg?url";
 import mouse from "./figures/mouse.svg?url";
 import styles from "./slingshot.module.css";
@@ -11,6 +12,7 @@ const PICTURES = {
 	dolphin: { url: dolphin, rest: "scaleX(-1)", ahead: "scaleX(-1)" },
 	banana: { url: banana, rest: "none", ahead: "rotate(90deg)" },
 	mouse: { url: mouse, rest: "scaleX(-1)", ahead: "scaleX(-1)" },
+	blackbird: { url: blackbird, rest: "scaleX(-1)", ahead: "scaleX(-1)" },
 } as const;
 
 /**

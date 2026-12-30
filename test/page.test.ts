@@ -60,7 +60,7 @@ it("hits the page's own controls", { timeout: 90_000 }, async () => {
 		await browser.screenshot(`${SHOTS}slingshot-picker.png`);
 		await browser.escape();
 		await browser.wait('document.querySelector("[data-slingshot-figure]") === null');
-		for (const figure of ["banana", "mouse", "dolphin"]) {
+		for (const figure of ["banana", "mouse", "blackbird", "dolphin"]) {
 			await browser.click("[data-slingshot-switch]");
 			await browser.settled(`[data-slingshot-figure=${figure}]`);
 			await browser.click(`[data-slingshot-figure=${figure}]`);

@@ -10,7 +10,7 @@ export const Shown = slingshotPlugin.pageSlot<boolean>("shown", {
 });
 
 /** The figures to choose from. */
-export const FIGURES = ["spark", "dolphin", "banana", "mouse"] as const;
+export const FIGURES = ["spark", "dolphin", "banana", "mouse", "blackbird"] as const;
 export type FigureName = (typeof FIGURES)[number];
 
 export const Chosen = slingshotPlugin.pageSlot<FigureName>("figure", {

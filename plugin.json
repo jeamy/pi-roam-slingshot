@@ -1,7 +1,7 @@
 {
 	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
 	"name": "jeamy.slingshot",
-	"version": "0.1.0",
+	"version": "0.2.0",
 	"title": "Slingshot",
 	"description": "A little figure on every page of Pi Roam: pull it back like a slingshot, aim along the dotted curve, let go, and it clicks what it hits."
 }
